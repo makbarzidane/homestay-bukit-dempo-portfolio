@@ -34,9 +34,6 @@ Project ini dibuat sebagai portfolio dan commercial template untuk website pengi
 - Vercel Deployment
 
 ## Screenshots
-
-Tambahkan screenshot aman dari:
-
 - Homepage desktop
 - Homepage mobile
 - Halaman daftar kamar
