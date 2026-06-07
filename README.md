@@ -3,13 +3,6 @@
 Website homestay full-stack dengan CMS custom untuk mengelola kamar, galeri, testimoni, pesan kontak, dan SEO halaman.
 
 ## Live Demo
-
-```txt
-https://zimeira.duazreklame.my.id
-```
-
-Backup Vercel URL:
-
 ```txt
 https://homestay-bukit-dempo.vercel.app
 ```
